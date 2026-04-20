@@ -24,7 +24,7 @@ public class MultiTasker extends Monster{
 	}
 	public void move(int distance) {
 		super.move((int)0.5*distance);
-	}
+	} 
 	
 	public void setEnergy(int energy) {
 		int newEnergy = this.getEnergy()+ energy+ 200;
